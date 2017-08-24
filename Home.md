@@ -19,7 +19,6 @@ It has been written in **Python** and is available both as a **library** and use
 #### Algorithm and parameters
 
 - [Algorithm and parameters](Algorithm_and_parameters)
-- [Perspectives](Perspectives)
 - [Distribution](Distribution)
 
 
