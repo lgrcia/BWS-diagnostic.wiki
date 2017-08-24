@@ -64,5 +64,5 @@ Follow the steps:
 6. Click on `Process`
 7. See directly the results by clicking `Show PROCESSED data` or follow the [single calibration analysis](Single calibration analysis)
 
-And you are done :+1:
+And you are done :collision:
 

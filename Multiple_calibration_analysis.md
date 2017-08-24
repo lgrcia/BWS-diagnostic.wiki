@@ -33,7 +33,7 @@ PROCESSED_folders = ["D:PROCESSED_folder_1",
 # Plot the analysis of multiple calibrations
 dt.plot_multiple_calibrations_analysis(folders=PROCESSED_folders, in_or_out='IN')
 ```
-![psb_laboratory_prototype_multiple_calibrations_analysis_in](/Users/lgr/Documents/BWS-diagnostic wiki/psb_laboratory_prototype_multiple_calibrations_analysis_in.png)
+![psb_laboratory_prototype_multiple_calibrations_analysis_in](images/psb_laboratory_prototype_multiple_calibrations_analysis_in.png)
 
 
 
@@ -62,7 +62,7 @@ dt.plot_global_residuals(folders=PROCESSED_folders)
 
 ```
 
-![fatigue_test_overall_residuals](/Users/lgr/Documents/BWS-diagnostic wiki/fatigue_test_overall_residuals.png)
+![fatigue_test_overall_residuals](images/fatigue_test_overall_residuals.png)
 
 #### **`plot_residuals_shape`** :
 
@@ -89,7 +89,7 @@ PROCESSED_folders = ["D:PROCESSED_folder_1",
 dt.plot_global_residuals(folders=PROCESSED_folders)
 ```
 
-![fatigue_calibrations_residuals_shape](/Users/lgr/Documents/BWS-diagnostic wiki/fatigue_calibrations_residuals_shape.png)
+![fatigue_calibrations_residuals_shape](images/fatigue_calibrations_residuals_shape.png)
 
 ## Cross-Calibration processing
 
@@ -179,5 +179,42 @@ ps.run()
 
 #### Post-processing with the BWS-diagnostic GUI
 
+You can post-process and analyse several calibration folders with the **BWS-diagnostic expert application**.
 
+1. Go on the upper tab `Multiple calibration analysis`
+
+2. Choose the folder containing the PROCESSED folder in `Search in Folder`
+
+3. `Import` and then select on the list the folder you want to choose
+
+   * To add a folder to the post-processing seletc it in the upper list and press `+`
+   * To remove a folder from the post-processing select it in the lower list and press `-`
+   * To clean the post-processing folder list press `reset`
+   * To put all the upper list folder into the post-processing list press `all`
+
+4. Choose you post-processing options
+
+   * `Use a specific reference folder` : 
+
+     To compute origin_residuals as the residuals w.r.t. a PROCESSED folder calibration curve
+
+   * `Use mean curve as reference` : 
+
+     To compute origin_residuals as the residuals w.r.t. the mean of all the calibrations curves
+
+   * `Each calibration use their proper` : 
+
+     To compute origin_residuals as the residuals w.r.t. their proper calibration curve
+
+5. `Process` to post-process the folder from your post-processing folder list
+
+6. `Plot multiple analysis` to plot the results
+
+
+
+Note that if you already post-processed the folder you can directly press `Plot multiple analysis` to see the results. 
+
+
+
+And you are done :collision: 
 
