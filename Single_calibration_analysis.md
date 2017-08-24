@@ -1,4 +1,4 @@
-# Single calibration using BWS-diagnostic library
+## Single calibration analysis using BWS-diagnostic library
 
 A single calibration anlalysis is done with the functions:
 
@@ -128,7 +128,7 @@ dt.plot_RDS(folder_name=PROCESSED_folder, in_or_out='OUT')
 
 
 
-# Single calibration using BWS-diagnostic GUI
+## Single calibration using BWS-diagnostic GUI
 
 1. Go to the upper tab `Single calibration analysis`
 2. Choose a folder in `Processed folder`
