@@ -6,7 +6,7 @@ The procedure to manually create a distribution is very simple.
 
 If you work with anaconda ([simple environment for begineers](Installation_and_usage)) open a new console window in `scripts\main` :(you can use `shift`+`right click` and `Open a terminal window here` on Windows) 
 
-```Python
+```shell
 >>> activate Conda35
 >>> pyinstaller -y --paths "E:/root_folder_path" 
 --add-data="E:/root_folder_path/data/parameters.cfg;data" 

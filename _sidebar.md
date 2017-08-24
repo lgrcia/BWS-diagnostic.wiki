@@ -15,6 +15,6 @@
 #### Algorithm and parameters
 
 - [Algorithm and parameters](Algorithm_and_parameters)
-- [Distribution](Distribution.md)
+- [Distribution](Distribution)
 
 
