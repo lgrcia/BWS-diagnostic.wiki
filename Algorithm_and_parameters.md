@@ -7,38 +7,38 @@ Here is its content description :
 ### [LabView output]
 
 ##### Naming 
-`data_SA`  *string* : Name of the OPS A data in the LabView application
-`data_SB`  *string* : Name of the OPS B data array in the LabView application
-`data_PD` *string* :  Name of the photodiode data array in the LabView application
-`automatic_ranging` *string* : Name of the data array in the LabView application defining where are located the IN and OUT scan
+- `data_SA`  *string* : Name of the OPS A data in the LabView application
+- `data_SB`  *string* : Name of the OPS B data array in the LabView application
+- `data_PD` *string* :  Name of the photodiode data array in the LabView application
+- `automatic_ranging` *string* : Name of the data array in the LabView application defining where are located the IN and OUT scan
 
 ### [OPS processing parameters]
 ##### OPS 
-`sampling_frequency` *float* :  sampling frquency of the Picoscope acquisition
-`prominence` *float* : Minimal peak prominance to be detected on a **normalised signal** (used in the peak detection algorithm)
-`slits_per_turn` *int* : number of mirrors on the circumference of the disk
-`relative_distance_correction_prameters` *float*  : range of RDS value cracterising disk defaults
-`camelback_threshold` *float*  : cutting threshold on the normalized signal to avoid camel back shapes
-`REMP_reference_threshold` *float*  : REMP threshold to detect references on a normalised signal
+- `sampling_frequency` *float* :  sampling frquency of the Picoscope acquisition
+- `prominence` *float* : Minimal peak prominance to be detected on a **normalised signal** (used in the peak detection algorithm)
+- `slits_per_turn` *int* : number of mirrors on the circumference of the disk
+- `relative_distance_correction_prameters` *float*  : range of RDS value cracterising disk defaults
+- `camelback_threshold` *float*  : cutting threshold on the normalized signal to avoid camel back shapes
+- `REMP_reference_threshold` *float*  : REMP threshold to detect references on a normalised signal
 
 #### Other
-`tdms_minimum_size` *int* : under this siwe file are considered as corrupted and are not processed
-`ffset_center` *float* : center of the disk on the LabView application
-`speed` *float*  : scanning speed in rad/s
+- `tdms_minimum_size` *int* : under this siwe file are considered as corrupted and are not processed
+- `ffset_center` *float* : center of the disk on the LabView application
+- `speed` *float*  : scanning speed in rad/s
 
 #### Time ranges
-`133rs_IN_rang` *[float, float]'*:  time range for IN-scan at 133 rad/s in s
-`133rs_OUT_rang`  *[float, float]* :  time range for OUT-scan at 133 rad/s in s
-`55rs_IN_range` *[float, float]'* :  time range for IN-scan at 55 rad/s in s
-`55rs_OUT_range` *[float, float]'*:  time range for OUT-scan at 55 rad/s in s
+- `133rs_IN_rang` *[float, float]'*:  time range for IN-scan at 133 rad/s in s
+- `133rs_OUT_rang`  *[float, float]* :  time range for OUT-scan at 133 rad/s in s
+- `55rs_IN_range` *[float, float]'* :  time range for IN-scan at 55 rad/s in s
+- `55rs_OUT_range` *[float, float]'*:  time range for OUT-scan at 55 rad/s in s
 
 #### Analysis window 
-`positions_for_fit` *[%, %]* : range of laser position to be used for the calibration curve fitting 
-`positions_for_analysis` *[%, %]* : range of laser position to be used for resiudals computation
+- `positions_for_fit` *[%, %]* : range of laser position to be used for the calibration curve fitting 
+- `positions_for_analysis` *[%, %]* : range of laser position to be used for resiudals computation
 
 #### Filters 
-`OPS_processing_filter_freq` *float*  : cutting frequency of the low pass filter applied to the OPS signal
-`peaks_detection_filter_freq` *float*  : cutting frequency of the low pass filter applied to the photodiode signal
+- `OPS_processing_filter_freq` *float*  : cutting frequency of the low pass filter applied to the OPS signal
+- `peaks_detection_filter_freq` *float*  : cutting frequency of the low pass filter applied to the photodiode signal
 
 
 
