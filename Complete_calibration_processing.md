@@ -4,7 +4,7 @@ The first step before processing any file is to setup the parameters with values
 
 ##  Processing using BWS-diagnostic library
 
-During a complete calibration the BWS realise multiple scan and the data comming form the calibration bench (OPS A, OPS B and the photodiode) is saved as **[tdms](http://www.ni.com/white-paper/3727/en/)** files into a **tdms folder**. 
+During a complete calibration the BWS operates multiple scans and the data coming form the calibration bench (OPS A, OPS B and the photometric data) is saved as **[tdms](http://www.ni.com/white-paper/3727/en/)** files into a **tdms folder**. 
 
 The processing start by localising the tdms folder and entering it as an input of the calibration processing function:
 
@@ -30,10 +30,10 @@ The folowing code will :
 
 | Name                    | Size  | Class    | Description                              |
 | ----------------------- | ----- | -------- | ---------------------------------------- |
-| **angular_position_SA** | **n** | *cell*   | Processed angular positions of sensor A for each scans |
-| **angular_position_SB** | **n** | *cell*   | Processed angular positions of sensor B for each scans |
-| **data_PD**             | 0     | *double* | Raw photodiode data for each scans       |
-| **eccentricity**        | **n** | *cell*   | Computed eccentricty for each scans      |
+| **angular_position_SA** | **n** | *cell*   | Processed angular positions of sensor A for each scan |
+| **angular_position_SB** | **n** | *cell*   | Processed angular positions of sensor B for each scan |
+| **data_PD**             | 0     | *double* | Raw photodiode data for each scan       |
+| **eccentricity**        | **n** | *cell*   | Computed eccentricty for each scan      |
 | **laser_position**      | **n** | *double* | LabView values of the laser position (to convert into real laser position) |
 | **occlusion_position**  | **n** | *double* | Angular position of the fork at laser crossing |
 | **scan_number**         | **n** | *cell*   | Scan index (useful for several scan at the same laser position) |
@@ -51,7 +51,7 @@ These files will then be used to [analyse the calibration data](Complete calibra
 
  ## Processing using BWS-diagnostic GUI
 
-Another way to process the data is to use the **BWS-diagnostic expert application**. It has the advantage of not using any code and allows to **test the processing with different parameters** before launching a complete calibration processing. On the other hand you can't process several calibration at once (which in something to avoid in order to adapt each parameters sets for the different calibrations)
+Another way to process the data is to use the **BWS-diagnostic expert application**. It has the advantage of not using any code and allows to **test the processing with different parameters** before launching a complete calibration processing. On the other hand you can't process several calibrations at once (which is something to avoid in order to adapt each parameter sets for the different calibrations)
 
 Follow the steps:
 
